@@ -1,12 +1,12 @@
 @font-face {
   font-family: 'DB';
-  src: url('../fonts/DB Heavent.ttf');
+  src: url('/fonts/DB Heavent.ttf');
   font-weight: normal;
 }
 
 @font-face {
   font-family: 'DB';
-  src: url('../fonts/DB Heavent Bd.ttf');
+  src: url('/fonts/DB Heavent Bd.ttf');
   font-weight: bold;
 }
 
@@ -36,13 +36,6 @@
   --c-t2-bl1: #18181880;
   --c-t3-bl1: #18181840;
 
-  --c-p1: #C060C0;
-  --c-p2: #A040A0;
-  --c-p3: #602560;
-  --c-t1-p2: #a040a0a0;
-  --c-t2-p2: #a040a080;
-  --c-t3-p2: #a040a040;
-
   --c-y1: #ffaa00;
   --c-t1-y1: #ffaa00a0;
 
@@ -55,11 +48,6 @@
   --c-g1: #60a060;
   --c-t1-g1: #60a060a0;
 
-
-  --s-page-w: 100dvw;
-  --s-page-h: 100dvh;
-
-
   --f-family-a1: 'DB';
 
   --f-size-1: 20px;
@@ -68,13 +56,6 @@
 
 /* Assign value variables to element variables (prefers-color-scheme: light)*/
 :root {
-  --c-border: var(--c-p1);
-  --c-text-theme: var(--c-p2);
-  --c-text-heading: var(--c-p2);
-  --c-text-comment: var(--c-gr3);
-  --c-a: var(--c-p1);
-  --c-a-bg: var(--c-t3-p2);
-
   --f-size: var(--f-size-1);
 
   --space-1: 0.5rem;
@@ -82,19 +63,13 @@
   --space-3: 1.5rem;
   --space-4: 2rem;
 
-  --space-device-0: 0rem;
-  --space-device-1: 0.5rem;
-  --space-device-2: 1rem;
-  --space-device-3: 1.5rem;
-  --space-device-4: 2rem;
-
-
   --c-main-bg1: var(--c-w4);
   --c-main-bg2: var(--c-w3);
   --c-main-bg3: var(--c-w2);
   --c-opposite-bg1: var(--c-bl2);
   --c-opposite-bg2: var(--c-bl3);
   --c-opposite-bg3: var(--c-gr1);
+
   --c-text: var(--c-bl1);
 }
 
@@ -122,7 +97,7 @@
 
 @media (hover: hover) {
   a:hover {
-    background: var(--c-t3-p2);
+    background: var(--c-t1-y1);
   }
 }
 
@@ -141,7 +116,7 @@
 }
 
 ::selection {
-  background: var(--c-t2-p2);
+  background: var(--c-t2-bl1);
   color: var(--c-w1);
 }
 
@@ -178,7 +153,7 @@ body {
 }
 
 a {
-  color: var(--c-a);
+  color: var(--c-y1);
   text-decoration: none;
   transition: background-color 250ms;
 }
