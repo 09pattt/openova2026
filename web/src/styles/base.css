@@ -143,6 +143,10 @@ a::selection {
   color: var(--c-y1);
 }
 
+img {
+  display: block; /* fix spacing problem */
+}
+
 h1, h2, h3, h4, h5, h6, p {
   animation: fadeIn 1s;
 }

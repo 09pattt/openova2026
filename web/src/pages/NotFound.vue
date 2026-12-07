@@ -7,7 +7,7 @@ import { RouterLink } from "vue-router";
   <ContentFrame>
     <header>
       <h1>ไม่พบหน้านี้</h1>
-      <RouterLink to="/">กลับหน้าเมนู</RouterLink>
+      <router-link to="/">กลับหน้าเมนู</router-link>
     </header>
   </ContentFrame>
 </template>
