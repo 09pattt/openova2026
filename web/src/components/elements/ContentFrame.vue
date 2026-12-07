@@ -29,6 +29,7 @@ defineProps({
 <style scoped>
 .app_center_frame {
   margin: 0 auto;
+  height: fit-content;
   width: 100%;
   min-width: 400px;
   max-width: 700px;

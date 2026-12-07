@@ -19,6 +19,8 @@ provide('theme', theme)
 div {
   width: 100vw;
   height: 100vh;
+  overflow-x: hidden;
+  overflow-y: scroll;
 
   background-color: var(--app-background);
 }
