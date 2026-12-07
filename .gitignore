@@ -1,1 +1,21 @@
 .env
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+.TemporaryItems/
+.VolumeIcon.icns
+
+# Visual Studio Code (keep shared extension recommendations)
+**/.vscode/*
+!**/.vscode/extensions.json
+
+# JetBrains IDEs
+**/.idea/
+*.iml
+**/out/
