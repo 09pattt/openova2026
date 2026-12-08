@@ -1,6 +1,11 @@
 <script setup>
 import ContentFrame from "@/components/elements/ContentFrame.vue";
 import { RouterLink } from "vue-router";
+import { inject } from "vue";
+
+const theme = inject('theme')
+
+theme.value.background = '#303040'
 </script>
 
 <template>
@@ -14,17 +19,17 @@ import { RouterLink } from "vue-router";
       <div class="menu-frame">
         <div class="button-frame">
           <router-link to="/games">
-            <h1>/games</h1>
+            /games
           </router-link>
         </div>
         <div class="button-frame">
           <router-link to="/devices">
-            <h1>/devices</h1>
+            /devices
           </router-link>
         </div>
         <div class="button-frame">
           <router-link to="/admin">
-            <h1>/admin</h1>
+            /admin
           </router-link>
         </div>
       </div>
@@ -48,7 +53,7 @@ import { RouterLink } from "vue-router";
 
   background: var(--c-bl2);
 
-  padding: 1rem;
+  padding: var(--space-1);
 }
 
 .poster-frame img {
@@ -61,10 +66,10 @@ import { RouterLink } from "vue-router";
 
   background: var(--c-bl1);
 
-  padding: 1rem;
+  padding: var(--space-1);
   display: grid;
-  grid-template-columns: 1fr;
-  row-gap: 1rem;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: var(--space-1);
 }
 
 .menu-frame .button-frame {
@@ -92,9 +97,5 @@ import { RouterLink } from "vue-router";
 
 .menu-frame .button-frame a:hover {
   background: none;
-}
-
-.menu-frame .button-frame h1 {
-  font-size: 3rem;
 }
 </style>
